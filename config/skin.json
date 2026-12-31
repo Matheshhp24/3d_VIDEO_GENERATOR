@@ -1,0 +1,214 @@
+{
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "copyright": "Copyright (c) 2020 Microsoft",
+  "license": "MIT",
+  "files": {
+    "assets/skin/m006_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_body_specular.tga",
+      "sourceSha256": "f3b693a9e7a6090f01a6e6f199eb9d53ba0b3f236ca596074fcb915d5bcfbc1f",
+      "sha256": "c7efcb157427ea24beccbc204de48ad19dccd8cdf250c67b9af6c35dcdb155a1"
+    },
+    "assets/skin/m006_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_head_color.tga",
+      "sourceSha256": "e889edd96192a396efec0bf0baed370fdff4a8d3b2efdc3809722eb19cd21941",
+      "sha256": "7e8f470766a5bafc8c4b361eaab10fd98e0f786fb0893ce5c3e2c4a6a277d7ab"
+    },
+    "assets/skin/m006_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_04/Textures/m006_head_specular.tga",
+      "sourceSha256": "dd4ca495955bab36c599030b880f78e8bb6f20d4112353298cdd8800d15a50ff",
+      "sha256": "f30697d2370e08fdd81be7b40f13ccacee55ca695fa235df06c27a6782148eb5"
+    },
+    "assets/skin/m014_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_head_specular.tga",
+      "sourceSha256": "74506bb81943954c6923108a80c82bd647de5bbb3c834d14847471e9b5e89afa",
+      "sha256": "9aace09dc42c45f32954c55b7f97181a56bef62b829993316deb8a2f6d9ad303"
+    },
+    "assets/skin/m014_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_head_color.tga",
+      "sourceSha256": "5d3723b8d6f6175b26adb1f2d46ade55b19630c2cee1bd2e43dbd293c6fa7d38",
+      "sha256": "abc1167238a62f36295e95a4e9dc60d1ca02195c3b58135c82d61f22aee699d4"
+    },
+    "assets/skin/m014_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_08/Textures/m014_body_specular.tga",
+      "sourceSha256": "16afa1e387ff944626e2399d00de4fb0428ed25d01a1b1288723b41fe807a8d2",
+      "sha256": "47b21dda398f45a9bce0a99dce06553757acf0e0658be7b29514b79cfa647f75"
+    },
+    "assets/skin/m024_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_head_specular.tga",
+      "sourceSha256": "0160159b16d6a5b565b1d8155f4f8614d7202c1c8e6e10ba21360cb60c81f82b",
+      "sha256": "08a1ee2a9935885f08a634bea6beaec56a1ef2c685406d5e8cda170416fd5a33"
+    },
+    "assets/skin/m024_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_head_color.tga",
+      "sourceSha256": "60e12ea8f638ddeb99f315a805b907c7ddbb5ea048234b0b1e58c5bfb8bc1dd3",
+      "sha256": "f8b9ecc19f0a5f5e922fdc64fb879796d0b5fa14838148c20217d4a4fc63a5e1"
+    },
+    "assets/skin/m019_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_16/Textures/m019_head_specular.tga",
+      "sourceSha256": "269d463d646488d60c299b3dbe6dc04e7ea710b60b4f73b41f6d8dc40586c822",
+      "sha256": "ff6b5ae8f8481d9a36626b6213c6f63571be7937208e06adcc284a9c7fbc2928"
+    },
+    "assets/skin/m024_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_10/Textures/m024_body_specular.tga",
+      "sourceSha256": "afb52fb44863182a26362309a867f22003401c28f21f6b88085f4af9442080cf",
+      "sha256": "da3530037f8bc67d9327e94db78f63d0369c07cfb6799ca56cb411df82054387"
+    },
+    "assets/skin/m019_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_16/Textures/m019_body_specular.tga",
+      "sourceSha256": "0817f42ed73a84c02ea0b951fd0cb8ca4bbb303f0f31e2811cc18eb2721cff45",
+      "sha256": "198dfb41cf910f4fc8fb6f34b85e1faa0afc3ed84f4b0688e57002e2f9481aa8"
+    },
+    "assets/skin/m019_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_16/Textures/m019_head_color.tga",
+      "sourceSha256": "e8ca7dabfcc79b31cd7e0f0fa4f58f718dcb4e79e48dcbd8d96ee11a9c332e7b",
+      "sha256": "3f5e8d482fcd4f4851a76a2bcc23a30a78740a7ebf69d0120556e6ee03b361f7"
+    },
+    "assets/skin/m022_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_17/Textures/m022_head_specular.tga",
+      "sourceSha256": "d426ab3384cbb9908d17ce4ac3246f57120a1cb089bc1085ae3c745d926c4b10",
+      "sha256": "2ff68debcae1c5a35772939b5328c6f0ff8942531bcbca8e540aa2f31fc5408a"
+    },
+    "assets/skin/m022_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_17/Textures/m022_head_color.tga",
+      "sourceSha256": "47ceae79a6d3760bbecf4302d5b9c647429943d48cc7ea25ac4696b363e5ea9c",
+      "sha256": "a805c14b951d2fb7f4a04e3a2acfba9660fcb8a7072b6a3fd6b8afd86bcc3fe7"
+    },
+    "assets/skin/m022_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_17/Textures/m022_body_specular.tga",
+      "sourceSha256": "f465181e404bd2a2005817217f65bf9a97c8b4098f1c155e62a58406a20701b7",
+      "sha256": "0c809d1faaffd28ba47977549a8f6e1fabcafc2d5e7d242afc7847facc223fde"
+    },
+    "assets/skin/f002_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_head_specular.tga",
+      "sourceSha256": "8030cc9f773767d22610db559be23999576f2f03f04d66b876737531480a4bfd",
+      "sha256": "3d7911f6aff0fcab7e2bde4ef4ddf2086a0b88887d7ad15624d769a7df2557c2"
+    },
+    "assets/skin/f002_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_head_color.tga",
+      "sourceSha256": "a258f150c9a185d0335b74bd16acb8f4c18eabf469e2e2ea97066e20aa475a66",
+      "sha256": "b28ddef9b36fbc859d089d86a589d6271aa0b0c140fae58cc1ee79124fd4c222"
+    },
+    "assets/skin/f002_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_02/Textures/f002_body_specular.tga",
+      "sourceSha256": "4bc4723109d2459e53f9d7573b72217586b5fbbaf41e7728b9d9629011e6994a",
+      "sha256": "7e5393b362ff175516a2d64980796cc0f3a7b16e27769c8db3db3eb812087b0a"
+    },
+    "assets/skin/f011_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_head_color.tga",
+      "sourceSha256": "f2439ebb800708c467f3cf0147568d3e9c3c61ac76977363fc992d16e8b38efe",
+      "sha256": "8f651a49a365109581f53f2a157ab2a42837c85e864ac427d347bd209d9b9ce3"
+    },
+    "assets/skin/f011_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_head_specular.tga",
+      "sourceSha256": "31ec6dba7675e53f03e3e2258ad4878ef01d4cff118b8339de7d8d54ef9aa747",
+      "sha256": "3551a07e35e4d46b5472745cab10ab627b3d380401e53140388e7633e43b6168"
+    },
+    "assets/skin/f011_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_11/Textures/f011_body_specular.tga",
+      "sourceSha256": "a26ccfbfc43e237f8d2c1dabaf8da033f533d6a14d5ebca004a212f0a5623ce3",
+      "sha256": "b6d914d3f23dcc89e4b6fd69d773ff6ab1f0b1c3922f3005860415e4a8e873bd"
+    },
+    "assets/av/Male_Adult_09.fbx": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09/Export/Male_Adult_09_facial.fbx",
+      "sha256": "4f2c074dde9e8fe7628e497e24f97557209c1997209a5004001660dded9ed142"
+    },
+    "assets/skin/m017_body_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09/Textures/m017_body_color.tga",
+      "sourceSha256": "6959a7dca441963ac10b0f86df4b3191ad5da839c16a1fc972da8464b6807b65",
+      "sha256": "19bcbcd21cfb55dc2ae37d527a4146e78ce75dcef88f8719cc517896be68e8a5"
+    },
+    "assets/skin/m017_body_normal.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09/Textures/m017_body_normal.tga",
+      "sourceSha256": "f537feb3af08b044db6fcff7f64f80b1d5b0f6ca754165bb1534e6e6aa7d2f7c",
+      "sha256": "d638023a3b4f7178e3be3e75f6ca1ec6c9b5491902a01c28536713c8d32256f0"
+    },
+    "assets/skin/m017_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09/Textures/m017_body_specular.tga",
+      "sourceSha256": "48f7aa4547e0a1188c4cbfbffe146a5bbff2d55d7c96905f5be8db684e98b5b6",
+      "sha256": "4f3baf23dcc782c8666e09dda253f18769ffb39e3497aa385febbf16c3756f72"
+    },
+    "assets/skin/m017_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09/Textures/m017_head_color.tga",
+      "sourceSha256": "5e4b4af1dc24660607fb96cebdafacae649f36d4a7bc8af99178634126664cb8",
+      "sha256": "61e1b29b95c6198321b7e97e04bcfaf894ad42a905ce2dc6b660effd730260a1"
+    },
+    "assets/skin/m017_head_normal.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09/Textures/m017_head_normal.tga",
+      "sourceSha256": "0198600cca68ce2fd7390593d547bb4b7c51cbbaaaca7f33599ba4750d351e53",
+      "sha256": "530f0fe06f93bcb8fb0e6d3e030dc2ce25bc6364b81ece46117f43d631d93a62"
+    },
+    "assets/skin/m017_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_09/Textures/m017_head_specular.tga",
+      "sourceSha256": "9887bb81d471d166d74f3c98cd91d4e3c07b1a40f256dd77eec901e1c210ccc2",
+      "sha256": "200efb53c9d86f7d34a2d825779498c73b074ff9e562dc979adf934b12014b12"
+    },
+    "assets/av/Male_Adult_11.fbx": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11/Export/Male_Adult_11_facial.fbx",
+      "sha256": "7c58b696c6f570a13dc6cb4d22f71d7ea82884eca095549fe2122c94a7f0b857"
+    },
+    "assets/skin/m001_body_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11/Textures/m001_body_color.tga",
+      "sourceSha256": "6e41493d53f3c52d59d70d0eb299b580e7e1895a599ee5843689691d20f9ca9f",
+      "sha256": "f3e3731301e48987c137a749f1886fa33f4c2809f701b92193e96d3f218469b6"
+    },
+    "assets/skin/m001_body_normal.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11/Textures/m001_body_normal.tga",
+      "sourceSha256": "e76e69a044c4bdb458ca112f87439aef2b9d9139b8ae695b2ea72fc7e7caff2c",
+      "sha256": "0b90c8d56248e5c075ffbff978ccace2f42d8d6e29f09b0360a7b358643d8f47"
+    },
+    "assets/skin/m001_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11/Textures/m001_body_specular.tga",
+      "sourceSha256": "9ebe6616c61f1b75f743ea1462410149554de0e4b3c5943c00729072241fc589",
+      "sha256": "eb6b944e1d10e6faa6e04195985d3261035b9b28408e3f9267844ca89ed644b9"
+    },
+    "assets/skin/m001_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11/Textures/m001_head_color.tga",
+      "sourceSha256": "75a2f5e67d9f2c43e83f2fa29e70c1e9bd83e5f2704e563997ae914f03f9771b",
+      "sha256": "035a9dec9b5dd3bb0d057cc9982f43e1fe06a7c6a00b3e4a2a67f4736b35a6c0"
+    },
+    "assets/skin/m001_head_normal.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11/Textures/m001_head_normal.tga",
+      "sourceSha256": "d1bf524ea5776dabf3597900932064a2b2cfc953c6f9ea9c5e4d5db6bd457e18",
+      "sha256": "e534525b6b04ceee82319803a6a62fa768053b4d09990fad35a1e08135551880"
+    },
+    "assets/skin/m001_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_11/Textures/m001_head_specular.tga",
+      "sourceSha256": "fe47c21ff060d668d9c4a5af5d00ba8497b230fa7b93e648e24cd5969981a025",
+      "sha256": "1208770fe61fc7a283f9e46c2186b7d082377c4abe30a76983373d249cfc939f"
+    },
+    "assets/av/Male_Adult_14.fbx": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Export/Male_Adult_14_facial.fbx",
+      "sha256": "b6db6c4e264dcdb8735a91158c1d5f9f182d4a2f6a77f904a59e98c6af9d33bc"
+    },
+    "assets/skin/m012_body_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_body_color.tga",
+      "sourceSha256": "04b656f0f0119ca6b5a4aa00fdccc19918fd18976a446f2f192753a4e73f0147",
+      "sha256": "f0984aec1dc4a125ccd065eafa28c33d5677e08a8a5ed5eab478cc1029455344"
+    },
+    "assets/skin/m012_body_normal.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_body_normal.tga",
+      "sourceSha256": "4d65bd9f3bfeaaf381a6cb7eeb4ed4afdf0b7c96cefda55a26334cf5114cb784",
+      "sha256": "4b08ab999a75bb431e43b25da588de316493d58f923e8c15122d1256f50ad469"
+    },
+    "assets/skin/m012_body_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_body_specular.tga",
+      "sourceSha256": "d182fea9c04c5f4d7b13e9f8403cef765406e077eed8e547d56f601ac9b583c8",
+      "sha256": "1cb258b4b6b9ad62b524f547506709c41798980959e65e95c3a510eefb5db8ee"
+    },
+    "assets/skin/m012_head_color.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_head_color.tga",
+      "sourceSha256": "520e067d7c117af8471f32e6e66dd80b0e87717c1218f0a3759dfd6db504a729",
+      "sha256": "c69ee79f5055e9133e0c5e9862c9579423b210673e429270dde19f5187910745"
+    },
+    "assets/skin/m012_head_normal.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_head_normal.tga",
+      "sourceSha256": "0b6a9318003c5485de34c0de36bf3ddf1a19bb06a431f6146d9f95534d3dc820",
+      "sha256": "676428bb95eccd6f8a71279790a6d7abd11c09e5ef54d8bf8b3d4821d0689bf1"
+    },
+    "assets/skin/m012_head_specular.png": {
+      "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_head_specular.tga",
+      "sourceSha256": "10e23bf49f35b333879c5e90f31af0bae3bb6b3068c1f187584e004a7d73d586",
+      "sha256": "0da178c0aad907cf80d0a07e904f3f152f0f673f0790c5b6185763bbddb26f82"
+    }
+  }
+}

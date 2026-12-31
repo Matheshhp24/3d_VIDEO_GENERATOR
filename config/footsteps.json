@@ -1,0 +1,29 @@
+{
+  "license": "CC-BY-3.0",
+  "credits": "assets/CREDITS.md",
+  "source": "https://opengameart.org/content/footsteps-on-different-surfaces",
+  "archive": "https://opengameart.org/sites/default/files/footsteps_0.zip",
+  "sha256": "542564e7f6b3a0b89a0d08542438e030e77a46303855fe5bf1644a48185861e9",
+  "files": {
+    "assets/audio/footsteps/boots/0.ogg": "28a77e3fc5cc53f5a45d08a429dd335bb6dd9fc3b6c5de23dd5fc0c6efc59cad",
+    "assets/audio/footsteps/boots/1.ogg": "638eb70bd1a36d83a81d123f59efa63b3619241f073a82bb318442f7cbd5048c",
+    "assets/audio/footsteps/boots/2.ogg": "1d91bd437de4da810a27ce4c605e3f8e51a63f4c8a430d54d1209c0ef4a7e142",
+    "assets/audio/footsteps/boots/license.txt": "c123ed9d342b62cfe886f95fac8ec6d4f5ba30fcdff2387d8a4890e8a4f08bb4",
+    "assets/audio/footsteps/tile/0.ogg": "f76b31475a44d21044dec9e5ee3001fad68c50b5f43bf6d5eb39641bab677257",
+    "assets/audio/footsteps/tile/1.ogg": "ae430e116eb2aee50873a7b9a7f408ffad8dc62d251222d4379ea8c2daebf6e2",
+    "assets/audio/footsteps/tile/2.ogg": "920828f7aee17680a9633402f016c490545ce208d3b5883ab013b717dec26eaa",
+    "assets/audio/footsteps/tile/license.txt": "c76a91a912d00bf084e5835964ea5c8b44f47794112c5d9e6d296cca44da0a40",
+    "assets/audio/footsteps/wood/0.ogg": "b39505d62798011433ca7dea1a4a7422f7c90a005881dcbe76e9cb8a31957082",
+    "assets/audio/footsteps/wood/1.ogg": "8148fe0946273b9126d29229f1e51be83267bf29b24c1ca4e4620dc830e8085b",
+    "assets/audio/footsteps/wood/2.ogg": "34dcbec32271d56f1fdd61b212ce745ee755bbfd1799eb041857a24cb6987de1",
+    "assets/audio/footsteps/wood/license.txt": "c1942e54d1b47535f60414577fa47d4af54ce3d6156e8d14db90f24fa6f1012b",
+    "assets/audio/footsteps/water/0.ogg": "7a4a2934576d03d765a640df07ad89b70b5a5b17ed7cc4b80c9de4c51da44b10",
+    "assets/audio/footsteps/water/1.ogg": "ed60614c620953220da1b3109e2bf5a6ff863f5aeeaba802f88d05595a9ec919",
+    "assets/audio/footsteps/water/2.ogg": "b5d523ad6246c89c82a633c5a89c859aec3a8c7ac0fd5f3bcf890583fcd2805c",
+    "assets/audio/footsteps/water/license.txt": "4ce92212722a6b7c5b6003223b2771974707ae2cd1b45103491ae94c707915a8",
+    "assets/audio/footsteps/grass/0.ogg": "8be12a0b02a130173a1d499b88ebdf9eabfd86e77a1f88ca4ac0d8a492be4dd2",
+    "assets/audio/footsteps/grass/1.ogg": "4546dd9d4bb0d2380c44298eb7a8016e477e0ca61e60ce8edc2dbfcecb350551",
+    "assets/audio/footsteps/grass/2.ogg": "9d76063b662aca8e9f3d85fecc2656383f15529c905d5b892d4023a72219cb8d",
+    "assets/audio/footsteps/grass/license.txt": "6834c1ca039666488c10c95388de053d0d2d313909f10e4be9f4457d264cfc63"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+output/
+/out.mp4
+.env
+*.log
+# Regenerable source meshes (the optimized GLBs are kept in assets/haven).
+assets/haven/tree_small_02/
+assets/haven/jacaranda_tree/
+
+# MakeHuman textures are embedded in each runtime GLB.
+assets/humans/*.png
+assets/humans/*.jpg

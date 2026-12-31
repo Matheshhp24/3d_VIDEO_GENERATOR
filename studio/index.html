@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flipbook · Animation Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf7ef;color:#282638;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+header,main,footer{max-width:1090px;margin:auto;padding:22px 32px}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{border-bottom:1px solid #dedbd2;font-size:22px;font-weight:850;letter-spacing:-1px}
+.logo{background:#ff684b;color:white;display:inline-block;border-radius:12px;transform:rotate(-9deg);padding:1px 10px;margin-right:10px}
+small,.note{color:#646274;font-size:13px;font-weight:500;letter-spacing:0}.online{color:#167862;font-weight:700}
+main{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding-top:34px}
+h1{font-size:clamp(36px,4vw,56px);line-height:1.01;letter-spacing:-2.5px;margin:13px 0 15px}p{margin:8px 0 22px;color:#625e71}
+label{font-weight:700;font-size:14px;display:block;flex:1;min-width:0}
+input,select,button,.button{font:inherit;padding:12px;border-radius:12px;border:1px solid #d4cfc8;width:100%;background:white;margin:6px 0 14px;color:inherit}
+input[type=file]{border:1.5px dashed #bcb7ae;padding:13px;font-weight:400}
+input::file-selector-button{border:none;border-radius:7px;background:#efecff;color:#473596;padding:8px 13px;margin-right:12px;font-weight:700;cursor:pointer}
+button,.button{background:#29263c;color:#fff;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+button:hover,.button:hover{background:#53449d}button:disabled{opacity:.6;cursor:wait}
+a,.link{color:#533fc1;font-weight:700;cursor:pointer}.link{border:0;padding:0;background:none;font-size:14px;width:auto;margin:0}.link:hover{background:none;text-decoration:underline}
+aside{background:radial-gradient(#c2b2eb 1px, transparent 1.3px) 0 0/16px 16px,#e4dcfa;padding:22px 25px 20px;border-radius:29px;text-align:center}
+video{display:block;width:min(100%,298px);aspect-ratio:9/16;border:5px solid #282638;box-shadow:7px 8px #28263826;border-radius:24px;margin:14px auto 22px;background:#282638}
+progress{width:100%;accent-color:#633bba}summary{cursor:pointer;font-weight:650;margin:8px 0}details{margin-bottom:17px}footer{flex-wrap:wrap;font-size:13px}#status{overflow-wrap:anywhere;font-weight:650;font-size:14px}
+[hidden]{display:none!important}.pill{display:inline-block;background:#ffe1ac;border-radius:9px;color:#72390d;padding:6px 11px;font-weight:750;font-size:12px;letter-spacing:1px}
+dialog{width:min(580px,92%);border:0;border-radius:24px;padding:26px;background:#fffdf7;color:inherit}dialog::backdrop{background:#201b4099}#results{overflow:auto;height:330px;line-height:2}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:20px}header,main,footer{padding:18px}.row{gap:10px}}
+</style></head>
+<body><header><div><span class="logo">▶</span>Flipbook</div><small class="online">● &nbsp; Local studio</small></header>
+<main><section>
+<span class="pill">2D ANIMATION</span>
+<h1>Bring your story<br>to life.</h1>
+<p>Turn a script and voiceover into a vertical animated film.</p>
+<form id="form">
+<div class="row"><label for="script">Story script</label><button type="button" class="link" id="example">Load sample</button></div>
+<input type="file" name="story" id="script" accept=".js,.json" required>
+<label>Voiceover <small> · Optional WAV, MP3 or M4A</small><input type="file" name="voice" accept=".wav,.mp3,.m4a"></label>
+<div class="row"><label>Quality<select name="quality"><option value="preview">Preview · 540p</option><option value="standard" selected>Full HD · 1080p</option><option value="ultra">Ultra · 1080p</option></select></label>
+<label>Cast seed<input name="cast" placeholder="Random each time" pattern="[a-zA-Z0-9_]{1,40}"></label></div>
+<label>Captions<select id="mode"><option>Use script captions</option><option value="auto">Transcribe voiceover locally</option><option value="srt">Upload timed SRT</option></select></label>
+<div id="auto" hidden><label>Speech language<select name="lang"><option value="ta">Tamil</option><option value="en">English</option><option value="hi">Hindi</option><option value="te">Telugu</option><option value="ml">Malayalam</option><option value="kn">Kannada</option><option value="es">Spanish</option><option value="fr">French</option></select></label><small>First use downloads Whisper. Review names and mixed-language speech.</small></div>
+<label id="sub" hidden>Subtitle file<input type="file" name="srt" accept=".srt"></label>
+<button id="go">Generate video &nbsp; →</button>
+<div class="row"><a href="/sample.js" download="story.js" class="link">Download template</a><button type="button" id="library" class="link">Explore assets ↗</button></div></form>
+</section>
+<aside><div class="row"><strong>Preview</strong><small>9:16 &nbsp; / &nbsp; MP4</small></div>
+<video id="video" poster="/poster.jpg" playsinline></video>
+<progress hidden id="progress" max="100"></progress>
+<div id="status" aria-live="polite">Sample frame · Postcards</div>
+<div id="links" hidden><a id="save" class="button" download="film.mp4">Download MP4</a>
+<a id="captions" download="captions.srt">Save subtitles</a> &nbsp; <a id="cast" download="cast.json">Save cast</a></div>
+</aside></main>
+<footer>Uploads and renders stay on this computer in output/studio.<span>Graphics by <a href="https://github.com/jdecked/twemoji">Twemoji</a> · CC BY 4.0</span></footer>
+<dialog><div class="row"><strong>Asset library</strong><button class="link" id="close">Close</button></div>
+<p>Use a role with -male or -female, a place as the environment preset, or an object name as the prop type.</p>
+<input id="search" placeholder="Search roles, places and objects" aria-label="Search assets"><div id="results"></div></dialog>
+<script src="/app.js"></script></body></html>

@@ -1,0 +1,479 @@
+{
+ "$comment": "Add assets here; no core code changes. models/clips/textures are built in; characters/props/sounds/animations/hdri add new names.",
+ "models": {
+  "male-adult-04": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_04.fbx",
+   "tex": "assets/av/m006",
+   "opacity": true,
+   "atlas": "jacket",
+   "hair": "curly",
+   "facialHair": "full-beard",
+   "license": "MIT (Microsoft Rocketbox)",
+   "detail": "assets/skin/m006"
+  },
+  "male-adult-08": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_08.fbx",
+   "tex": "assets/av/m014",
+   "opacity": true,
+   "atlas": "shirt",
+   "hair": "short-brushed-up",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)",
+   "detail": "assets/skin/m014"
+  },
+  "male-adult-10": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_10.fbx",
+   "tex": "assets/av/m024",
+   "opacity": true,
+   "atlas": "jacket",
+   "hair": "medium-thick",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)",
+   "detail": "assets/skin/m024"
+  },
+  "male-adult-16": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_16.fbx",
+   "tex": "assets/av/m019",
+   "atlas": "tshirt",
+   "hair": "short-textured",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)",
+   "detail": "assets/skin/m019"
+  },
+  "male-adult-17": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_17.fbx",
+   "tex": "assets/av/m022",
+   "atlas": "hoodie",
+   "hair": "tied-back",
+   "facialHair": "goatee",
+   "license": "MIT (Microsoft Rocketbox)",
+   "skinGain": 1.28,
+   "detail": "assets/skin/m022"
+  },
+  "female-adult-02": {
+   "gender": "female",
+   "file": "assets/av/Female_Adult_02.fbx",
+   "tex": "assets/av/f002",
+   "opacity": true,
+   "atlas": "femaleTop",
+   "hair": "long-tied",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)",
+   "detail": "assets/skin/f002"
+  },
+  "female-adult-11": {
+   "gender": "female",
+   "file": "assets/av/Female_Adult_11.fbx",
+   "tex": "assets/av/f011",
+   "opacity": true,
+   "atlas": "femaleDress",
+   "hair": "bun",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)",
+   "detail": "assets/skin/f011"
+  },
+  "male-adult-09": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_09.fbx",
+   "tex": "assets/skin/m017",
+   "texExt": "png",
+   "detail": "assets/skin/m017",
+   "atlas": "crew",
+   "hair": "swept",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "male-adult-11": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_11.fbx",
+   "tex": "assets/skin/m001",
+   "texExt": "png",
+   "detail": "assets/skin/m001",
+   "atlas": "pocket",
+   "hair": "cropped",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "male-adult-14": {
+   "gender": "male",
+   "file": "assets/av/Male_Adult_14.fbx",
+   "tex": "assets/skin/m012",
+   "texExt": "png",
+   "detail": "assets/skin/m012",
+   "atlas": "tailored",
+   "hair": "receding",
+   "facialHair": "none",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "mh-arun": {
+   "gender": "male",
+   "file": "assets/humans/arun.glb",
+   "profile": "makehuman",
+   "hair": "short-parted",
+   "facialHair": "none",
+   "scale": 0.01,
+   "license": "MakeHuman CC0, Microsoft rig MIT",
+   "padClearance": 0.007,
+   "outfit": "stripe",
+   "skinGain": 1
+  },
+  "mh-ravi": {
+   "gender": "male",
+   "file": "assets/humans/ravi.glb",
+   "profile": "makehuman",
+   "hair": "short-brushed",
+   "facialHair": "none",
+   "scale": 0.01,
+   "license": "MakeHuman CC0, Microsoft rig MIT",
+   "padClearance": 0.007,
+   "outfit": "indigo",
+   "skinGain": 1
+  },
+  "mh-dev": {
+   "gender": "male",
+   "file": "assets/humans/dev.glb",
+   "profile": "makehuman",
+   "hair": "short-cropped",
+   "facialHair": "none",
+   "scale": 0.01,
+   "license": "MakeHuman CC0, Microsoft rig MIT",
+   "padClearance": 0.007,
+   "outfit": "tee",
+   "skinGain": 1.9
+  }
+ },
+ "clips": {
+  "cell_phone_textmessage": {
+   "file": "assets/anim/cell_phone_textmessage.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "cheer_01": {
+   "file": "assets/anim/cheer_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "cheer_03": {
+   "file": "assets/anim/cheer_03.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "claphands_01": {
+   "file": "assets/anim/claphands_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "crouch_idle": {
+   "file": "assets/anim/crouch_idle.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "drink_drinking": {
+   "file": "assets/anim/drink_drinking.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_gestic_laugh_loud": {
+   "file": "assets/anim/f_gestic_laugh_loud.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_gestic_listen_sad_01": {
+   "file": "assets/anim/f_gestic_listen_sad_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_gestic_talk_angry_01": {
+   "file": "assets/anim/f_gestic_talk_angry_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_gestic_talk_excited_01": {
+   "file": "assets/anim/f_gestic_talk_excited_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_gestic_talk_self-assured_01": {
+   "file": "assets/anim/f_gestic_talk_self-assured_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_hold_bag_talk": {
+   "file": "assets/anim/f_hold_bag_talk.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_idle_angry_01": {
+   "file": "assets/anim/f_idle_angry_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_idle_nervous_01": {
+   "file": "assets/anim/f_idle_nervous_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_idle_neutral_01": {
+   "file": "assets/anim/f_idle_neutral_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_idle_neutral_02": {
+   "file": "assets/anim/f_idle_neutral_02.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_idle_waiting_01": {
+   "file": "assets/anim/f_idle_waiting_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_sit_table_idle_neutral_01": {
+   "file": "assets/anim/f_sit_table_idle_neutral_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_walk_neutral": {
+   "file": "assets/anim/f_walk_neutral.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "f_walk_self-assured": {
+   "file": "assets/anim/f_walk_self-assured.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "gestic_laugh_loud": {
+   "file": "assets/anim/gestic_laugh_loud.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "gestic_listen_angry_01": {
+   "file": "assets/anim/gestic_listen_angry_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "gestic_listen_deny_01": {
+   "file": "assets/anim/gestic_listen_deny_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "gestic_talk_excited_01": {
+   "file": "assets/anim/gestic_talk_excited_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "gestic_talk_nervous_01": {
+   "file": "assets/anim/gestic_talk_nervous_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "gestic_talk_neutral_01": {
+   "file": "assets/anim/gestic_talk_neutral_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "gestic_talk_relaxed_01": {
+   "file": "assets/anim/gestic_talk_relaxed_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "hold_bag_idle": {
+   "file": "assets/anim/hold_bag_idle.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "idle_look_around_01": {
+   "file": "assets/anim/idle_look_around_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "idle_nervous_01": {
+   "file": "assets/anim/idle_nervous_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "idle_neutral_01": {
+   "file": "assets/anim/idle_neutral_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "idle_neutral_02": {
+   "file": "assets/anim/idle_neutral_02.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "idle_scratch_head_01": {
+   "file": "assets/anim/idle_scratch_head_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "idle_touch_face_01": {
+   "file": "assets/anim/idle_touch_face_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "idle_waiting_01": {
+   "file": "assets/anim/idle_waiting_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "run_neutral": {
+   "file": "assets/anim/run_neutral.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "sit_table_idle_neutral_01": {
+   "file": "assets/anim/sit_table_idle_neutral_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "walk_neutral": {
+   "file": "assets/anim/walk_neutral.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "wave_01": {
+   "file": "assets/anim/wave_01.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "work_mid": {
+   "file": "assets/anim/work_mid.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  },
+  "work_table": {
+   "file": "assets/anim/work_table.fbx",
+   "license": "MIT (Microsoft Rocketbox)"
+  }
+ },
+ "textures": {
+  "red_dirt_mud_01": {
+   "license": "CC0 (Poly Haven)",
+   "diffuse": "assets/haven/red_dirt_mud_01/red_dirt_mud_01_diff_2k.jpg",
+   "normal": "assets/haven/red_dirt_mud_01/red_dirt_mud_01_nor_gl_2k.jpg",
+   "roughness": "assets/haven/red_dirt_mud_01/red_dirt_mud_01_arm_2k.jpg",
+   "ao": "assets/haven/red_dirt_mud_01/red_dirt_mud_01_arm_2k.jpg"
+  },
+  "asphalt_02": {
+   "diffuse": "assets/tex/asphalt_02_diff.jpg",
+   "normal": "assets/tex/asphalt_02_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)",
+   "roughness": "assets/haven/asphalt_02/asphalt_02_arm_2k.jpg",
+   "ao": "assets/haven/asphalt_02/asphalt_02_arm_2k.jpg",
+   "metalness": "assets/haven/asphalt_02/asphalt_02_arm_2k.jpg",
+   "high": {
+    "diffuse": "assets/haven/asphalt_02/asphalt_02_diff_4k.jpg",
+    "normal": "assets/haven/asphalt_02/asphalt_02_nor_gl_4k.jpg"
+   }
+  },
+  "clay_roof_tiles_02": {
+   "diffuse": "assets/tex/clay_roof_tiles_02_diff.jpg",
+   "normal": "assets/tex/clay_roof_tiles_02_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)"
+  },
+  "concrete_floor_worn_001": {
+   "diffuse": "assets/tex/concrete_floor_worn_001_diff.jpg",
+   "normal": "assets/tex/concrete_floor_worn_001_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)",
+   "roughness": "assets/haven/concrete_floor_worn_001/concrete_floor_worn_001_arm_2k.jpg",
+   "ao": "assets/haven/concrete_floor_worn_001/concrete_floor_worn_001_arm_2k.jpg",
+   "metalness": "assets/haven/concrete_floor_worn_001/concrete_floor_worn_001_arm_2k.jpg",
+   "high": {
+    "diffuse": "assets/haven/concrete_floor_worn_001/concrete_floor_worn_001_diff_2k.jpg",
+    "normal": "assets/haven/concrete_floor_worn_001/concrete_floor_worn_001_nor_gl_2k.jpg"
+   }
+  },
+  "floor_tiles_06": {
+   "diffuse": "assets/tex/floor_tiles_06_diff.jpg",
+   "normal": "assets/tex/floor_tiles_06_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)"
+  },
+  "oak_veneer_01": {
+   "diffuse": "assets/tex/oak_veneer_01_diff.jpg",
+   "normal": "assets/tex/oak_veneer_01_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)"
+  },
+  "painted_plaster_wall": {
+   "diffuse": "assets/tex/painted_plaster_wall_diff.jpg",
+   "normal": "assets/tex/painted_plaster_wall_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)",
+   "roughness": "assets/haven/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+   "ao": "assets/haven/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+   "metalness": "assets/haven/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+   "high": {
+    "diffuse": "assets/haven/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+    "normal": "assets/haven/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg"
+   }
+  },
+  "patterned_terracotta_tiling": {
+   "diffuse": "assets/tex/patterned_terracotta_tiling_diff.jpg",
+   "normal": "assets/tex/patterned_terracotta_tiling_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)"
+  },
+  "plastered_wall_02": {
+   "diffuse": "assets/tex/plastered_wall_02_diff.jpg",
+   "normal": "assets/tex/plastered_wall_02_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)"
+  },
+  "wood_table_worn": {
+   "diffuse": "assets/tex/wood_table_worn_diff.jpg",
+   "normal": "assets/tex/wood_table_worn_nor_gl.jpg",
+   "license": "CC0 (Poly Haven)",
+   "roughness": "assets/haven/wood_table_worn/wood_table_worn_arm_2k.jpg",
+   "ao": "assets/haven/wood_table_worn/wood_table_worn_arm_2k.jpg",
+   "metalness": "assets/haven/wood_table_worn/wood_table_worn_arm_2k.jpg",
+   "high": {
+    "diffuse": "assets/haven/wood_table_worn/wood_table_worn_diff_2k.jpg",
+    "normal": "assets/haven/wood_table_worn/wood_table_worn_nor_gl_2k.jpg"
+   }
+  }
+ },
+ "characters": {},
+ "props": {},
+ "sounds": {
+  "stepBoots": {
+   "file": "assets/audio/footsteps/boots/0.ogg",
+   "variants": [
+    "assets/audio/footsteps/boots/0.ogg",
+    "assets/audio/footsteps/boots/1.ogg",
+    "assets/audio/footsteps/boots/2.ogg"
+   ],
+   "gain": 0.58,
+   "license": "CC-BY-3.0",
+   "source": "https://opengameart.org/content/footsteps-on-different-surfaces"
+  },
+  "stepTile": {
+   "file": "assets/audio/footsteps/tile/0.ogg",
+   "variants": [
+    "assets/audio/footsteps/tile/0.ogg",
+    "assets/audio/footsteps/tile/1.ogg",
+    "assets/audio/footsteps/tile/2.ogg"
+   ],
+   "gain": 0.58,
+   "license": "CC-BY-3.0",
+   "source": "https://opengameart.org/content/footsteps-on-different-surfaces"
+  },
+  "stepWood": {
+   "file": "assets/audio/footsteps/wood/0.ogg",
+   "variants": [
+    "assets/audio/footsteps/wood/0.ogg",
+    "assets/audio/footsteps/wood/1.ogg",
+    "assets/audio/footsteps/wood/2.ogg"
+   ],
+   "gain": 0.58,
+   "license": "CC-BY-3.0",
+   "source": "https://opengameart.org/content/footsteps-on-different-surfaces"
+  },
+  "stepWater": {
+   "file": "assets/audio/footsteps/water/0.ogg",
+   "variants": [
+    "assets/audio/footsteps/water/0.ogg",
+    "assets/audio/footsteps/water/1.ogg",
+    "assets/audio/footsteps/water/2.ogg"
+   ],
+   "gain": 0.58,
+   "license": "CC-BY-3.0",
+   "source": "https://opengameart.org/content/footsteps-on-different-surfaces"
+  },
+  "stepGrass": {
+   "file": "assets/audio/footsteps/grass/0.ogg",
+   "variants": [
+    "assets/audio/footsteps/grass/0.ogg",
+    "assets/audio/footsteps/grass/1.ogg",
+    "assets/audio/footsteps/grass/2.ogg"
+   ],
+   "gain": 0.58,
+   "license": "CC-BY-3.0",
+   "source": "https://opengameart.org/content/footsteps-on-different-surfaces"
+  }
+ },
+ "animations": {},
+ "hdri": {
+  "morning": "assets/haven/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+  "midday": "assets/haven/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+  "cloudy": "assets/haven/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+  "goldenHour": "assets/haven/venice_sunset/venice_sunset_1k.hdr",
+  "sunset": "assets/haven/venice_sunset/venice_sunset_1k.hdr"
+ },
+ "scenery": {
+  "classic_laptop": "assets/haven/classic_laptop/classic_laptop_1k.gltf",
+  "plastic_monobloc_chair_01": "assets/haven/plastic_monobloc_chair_01/plastic_monobloc_chair_01_1k.gltf",
+  "painted_wooden_bench": "assets/haven/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+  "binder_notebook": "assets/haven/binder_notebook/binder_notebook_1k.gltf",
+  "potted_plant_01": "assets/haven/potted_plant_01/potted_plant_01_1k.gltf",
+  "ceiling_fan": "assets/haven/ceiling_fan/ceiling_fan_1k.gltf",
+  "jacaranda_tree": "assets/haven/jacaranda_tree.glb",
+  "tree_small_02": "assets/haven/tree_small_02.glb",
+  "conceptCar": "assets/vehicles/CarConcept.glb",
+  "modular_urban_apartments_facade": "assets/haven/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+  "rollershutter_door": "assets/haven/rollershutter_door/rollershutter_door_1k.gltf",
+  "rollershutter_window_01": "assets/haven/rollershutter_window_01/rollershutter_window_01_1k.gltf"
+ }
+}

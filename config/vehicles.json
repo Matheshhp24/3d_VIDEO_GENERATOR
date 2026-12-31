@@ -1,0 +1,12 @@
+{
+  "conceptCar": {
+    "license": "CC-BY-4.0",
+    "credit": "Car Concept by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept. Animated wheels, customized paint and hidden emblems. Khronos marks remain the property of Khronos Group.",
+    "files": {
+      "assets/vehicles/CarConcept.glb": {
+        "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb",
+        "sha256": "c272098089d78c5cd9fd9f24ff50ee8acf8d932c55f2d55fc10adb6c8998966b"
+      }
+    }
+  }
+}

@@ -1,0 +1,1367 @@
+{
+  "schemaVersion": "1.0",
+  "rendering": {
+    "floorReflection": {
+      "path": "environment.options.floorReflection",
+      "range": [
+        0,
+        1
+      ],
+      "presets": [
+        "standard",
+        "ultra"
+      ]
+    },
+    "importedProps": [
+      "conceptCar",
+      "chair",
+      "laptop",
+      "notebook",
+      "pottedPlant"
+    ],
+    "automaticFootsteps": [
+      "stepBoots",
+      "stepGrass",
+      "stepTile",
+      "stepWater",
+      "stepWood"
+    ]
+  },
+  "characterPresets": {
+    "indian-young-male": {
+      "gender": "male",
+      "age": 24,
+      "model": "male-adult-16",
+      "garment": "shirt-trousers",
+      "accessories": []
+    },
+    "indian-young-female": {
+      "gender": "female",
+      "age": 23,
+      "model": "female-adult-11",
+      "garment": "saree",
+      "accessories": [
+        "bindi",
+        "jewellery"
+      ]
+    },
+    "college-student-male": {
+      "gender": "male",
+      "age": 20,
+      "model": "male-adult-08",
+      "garment": "shirt-trousers",
+      "accessories": [
+        "backpack"
+      ]
+    },
+    "college-student-female": {
+      "gender": "female",
+      "age": 20,
+      "model": "female-adult-02",
+      "garment": "long-skirt",
+      "accessories": [
+        "backpack",
+        "bindi"
+      ]
+    },
+    "shopkeeper": {
+      "gender": "male",
+      "age": 45,
+      "model": "male-adult-08",
+      "garment": "veshti",
+      "accessories": [
+        "towel"
+      ]
+    },
+    "middle-aged-man": {
+      "gender": "male",
+      "age": 46,
+      "model": "male-adult-08",
+      "garment": "shirt-trousers",
+      "accessories": []
+    },
+    "middle-aged-woman": {
+      "gender": "female",
+      "age": 44,
+      "model": "female-adult-02",
+      "garment": "saree",
+      "accessories": [
+        "bindi",
+        "jewellery",
+        "jasmine",
+        "bangles"
+      ]
+    },
+    "office-employee-male": {
+      "gender": "male",
+      "age": 29,
+      "model": "male-adult-08",
+      "garment": "shirt-trousers",
+      "accessories": [
+        "idCard",
+        "watch"
+      ]
+    },
+    "office-employee-female": {
+      "gender": "female",
+      "age": 28,
+      "model": "female-adult-11",
+      "garment": "saree",
+      "accessories": [
+        "bindi",
+        "idCard"
+      ]
+    },
+    "village-resident-male": {
+      "gender": "male",
+      "age": 36,
+      "model": "male-adult-10",
+      "garment": "lungi",
+      "accessories": []
+    },
+    "village-resident-female": {
+      "gender": "female",
+      "age": 34,
+      "model": "female-adult-11",
+      "garment": "saree",
+      "accessories": [
+        "bindi",
+        "jewellery",
+        "bangles"
+      ]
+    },
+    "farmer": {
+      "gender": "male",
+      "age": 50,
+      "model": "male-adult-10",
+      "garment": "veshti",
+      "accessories": [
+        "headTowel",
+        "towel"
+      ]
+    },
+    "delivery-worker": {
+      "gender": "male",
+      "age": 27,
+      "model": "male-adult-16",
+      "garment": "shirt-trousers",
+      "accessories": [
+        "cap",
+        "backpack"
+      ]
+    },
+    "mechanic": {
+      "gender": "male",
+      "age": 33,
+      "model": "male-adult-04",
+      "garment": "shirt-trousers",
+      "accessories": [
+        "towel"
+      ]
+    },
+    "elderly-man": {
+      "gender": "male",
+      "age": 70,
+      "model": "male-adult-08",
+      "garment": "veshti",
+      "accessories": [
+        "spectacles",
+        "towel"
+      ]
+    },
+    "elderly-woman": {
+      "gender": "female",
+      "age": 68,
+      "model": "female-adult-02",
+      "garment": "saree",
+      "accessories": [
+        "spectacles",
+        "bindi"
+      ]
+    }
+  },
+  "characterModels": {
+    "male-adult-04": {
+      "gender": "male",
+      "hairstyle": "curly",
+      "builtInFacialHair": "full-beard"
+    },
+    "male-adult-08": {
+      "gender": "male",
+      "hairstyle": "short-brushed-up",
+      "builtInFacialHair": "none"
+    },
+    "male-adult-10": {
+      "gender": "male",
+      "hairstyle": "medium-thick",
+      "builtInFacialHair": "none"
+    },
+    "male-adult-16": {
+      "gender": "male",
+      "hairstyle": "short-textured",
+      "builtInFacialHair": "none"
+    },
+    "male-adult-17": {
+      "gender": "male",
+      "hairstyle": "tied-back",
+      "builtInFacialHair": "goatee"
+    },
+    "female-adult-02": {
+      "gender": "female",
+      "hairstyle": "long-tied",
+      "builtInFacialHair": "none"
+    },
+    "female-adult-11": {
+      "gender": "female",
+      "hairstyle": "bun",
+      "builtInFacialHair": "none"
+    },
+    "male-adult-09": {
+      "gender": "male",
+      "hairstyle": "swept",
+      "builtInFacialHair": "none"
+    },
+    "male-adult-11": {
+      "gender": "male",
+      "hairstyle": "cropped",
+      "builtInFacialHair": "none"
+    },
+    "male-adult-14": {
+      "gender": "male",
+      "hairstyle": "receding",
+      "builtInFacialHair": "none"
+    },
+    "mh-arun": {
+      "gender": "male",
+      "hairstyle": "short-parted",
+      "builtInFacialHair": "none"
+    },
+    "mh-ravi": {
+      "gender": "male",
+      "hairstyle": "short-brushed",
+      "builtInFacialHair": "none"
+    },
+    "mh-dev": {
+      "gender": "male",
+      "hairstyle": "short-cropped",
+      "builtInFacialHair": "none"
+    }
+  },
+  "appearance": {
+    "skinTone": [
+      "fair",
+      "wheatish",
+      "medium",
+      "brown",
+      "deep"
+    ],
+    "hairColor": [
+      "black",
+      "darkBrown",
+      "brown",
+      "saltPepper",
+      "grey",
+      "white"
+    ],
+    "bodyType": [
+      "slim",
+      "average",
+      "heavy",
+      "broad"
+    ],
+    "garment": {
+      "male": [
+        "shirt-trousers",
+        "veshti",
+        "lungi"
+      ],
+      "female": [
+        "saree",
+        "long-skirt",
+        "western"
+      ]
+    },
+    "pattern": [
+      "solid",
+      "check",
+      "stripe"
+    ],
+    "facialHair": [
+      "none",
+      "moustache",
+      "thick-moustache"
+    ],
+    "accessories": [
+      "spectacles",
+      "towel",
+      "headTowel",
+      "backpack",
+      "bindi",
+      "jewellery",
+      "jasmine",
+      "bangles",
+      "cap",
+      "watch",
+      "idCard"
+    ],
+    "clothing": [
+      "casual-shirt",
+      "formal-shirt",
+      "t-shirt",
+      "work-uniform",
+      "veshti-shirt",
+      "silk-saree",
+      "cotton-saree"
+    ],
+    "height": [
+      1.3,
+      2
+    ],
+    "age": [
+      18,
+      95
+    ]
+  },
+  "environments": {
+    "village-street": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "road",
+        "bench",
+        "shopFront",
+        "farEnd"
+      ],
+      "walkPaths": true,
+      "roads": true
+    },
+    "urban-street": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "pavementLeft",
+        "pavementRight",
+        "roadside",
+        "farEnd"
+      ],
+      "walkPaths": true,
+      "roads": true
+    },
+    "residential-house": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "doorstep",
+        "yard",
+        "gate",
+        "door"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "apartment": {
+      "indoor": true,
+      "defaultLighting": "indoorWarm",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "sofa",
+        "window",
+        "table"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "office": {
+      "indoor": true,
+      "defaultLighting": "indoorFluorescent",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "meetingLeft",
+        "meetingRight",
+        "deskLeft",
+        "deskRight",
+        "whiteboard"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "college-campus": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "bench",
+        "lawn",
+        "entrance"
+      ],
+      "walkPaths": true,
+      "roads": false
+    },
+    "hostel": {
+      "indoor": true,
+      "defaultLighting": "indoorWarm",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "bedLeft",
+        "bedRight",
+        "desk"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "classroom": {
+      "indoor": true,
+      "defaultLighting": "indoorFluorescent",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "board",
+        "deskFront",
+        "teacher"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "grocery-shop": {
+      "indoor": true,
+      "defaultLighting": "indoorWarm",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "counter",
+        "customer",
+        "aisle"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "tea-shop": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "counter",
+        "customer",
+        "bench",
+        "roadside"
+      ],
+      "walkPaths": true,
+      "roads": true
+    },
+    "restaurant": {
+      "indoor": true,
+      "defaultLighting": "indoorWarm",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "counter",
+        "tableLeft",
+        "tableRight"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "printing-shop": {
+      "indoor": true,
+      "defaultLighting": "indoorFluorescent",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "counter",
+        "customer",
+        "printers"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "mechanic-workshop": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "bikeSpot",
+        "bench",
+        "entrance"
+      ],
+      "walkPaths": false,
+      "roads": true
+    },
+    "warehouse": {
+      "indoor": true,
+      "defaultLighting": "indoorFluorescent",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "bay",
+        "racks",
+        "cartons"
+      ],
+      "walkPaths": true,
+      "roads": false
+    },
+    "construction-site": {
+      "indoor": false,
+      "defaultLighting": "midday",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "bricks",
+        "mixer",
+        "sign"
+      ],
+      "walkPaths": true,
+      "roads": false
+    },
+    "bus-stand": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "waiting",
+        "bench",
+        "kerb"
+      ],
+      "walkPaths": true,
+      "roads": true
+    },
+    "hospital": {
+      "indoor": true,
+      "defaultLighting": "indoorFluorescent",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "reception",
+        "door",
+        "waiting"
+      ],
+      "walkPaths": false,
+      "roads": false
+    },
+    "railway-side": {
+      "indoor": false,
+      "defaultLighting": "morning",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "trackside",
+        "wall"
+      ],
+      "walkPaths": true,
+      "roads": true
+    },
+    "agricultural-field": {
+      "indoor": false,
+      "defaultLighting": "goldenHour",
+      "marks": [
+        "centre",
+        "left",
+        "right",
+        "back",
+        "front",
+        "path",
+        "bund",
+        "well"
+      ],
+      "walkPaths": true,
+      "roads": false
+    }
+  },
+  "animations": {
+    "idle": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "stand": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "wait": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "nervous": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "lookAround": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "walk": {
+      "channel": "body",
+      "needs": [],
+      "moves": true,
+      "duration": null
+    },
+    "run": {
+      "channel": "body",
+      "needs": [],
+      "moves": true,
+      "duration": null
+    },
+    "sit": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "talk": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "talkExcited": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "talkRelaxed": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "talkNervous": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "sitTalk": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "laugh": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "wave": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "clap": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "cheer": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "happy": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "angry": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "argue": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "confused": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "disappointed": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "think": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "surprised": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "crouch": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "work": {
+      "channel": "body",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "usePhone": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "pickUp": {
+      "channel": "arms",
+      "needs": [
+        "prop"
+      ],
+      "moves": false,
+      "duration": 1.2
+    },
+    "putDown": {
+      "channel": "arms",
+      "needs": [
+        "prop"
+      ],
+      "moves": false,
+      "duration": 1.2
+    },
+    "handOver": {
+      "channel": "arms",
+      "needs": [
+        "prop",
+        "to"
+      ],
+      "moves": false,
+      "duration": 1.4
+    },
+    "hold": {
+      "channel": "arms",
+      "needs": [
+        "prop"
+      ],
+      "moves": false,
+      "duration": null
+    },
+    "openDoor": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": 1.4
+    },
+    "point": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": 1.8
+    },
+    "type": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "read": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "eat": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "drink": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "drive": {
+      "channel": "arms",
+      "needs": [
+        "vehicle"
+      ],
+      "moves": false,
+      "duration": null
+    },
+    "ride": {
+      "channel": "arms",
+      "needs": [
+        "vehicle"
+      ],
+      "moves": false,
+      "duration": null
+    },
+    "release": {
+      "channel": "arms",
+      "needs": [],
+      "moves": false,
+      "duration": null
+    },
+    "nod": {
+      "channel": "head",
+      "needs": [],
+      "moves": false,
+      "duration": 1.2
+    },
+    "shakeHead": {
+      "channel": "head",
+      "needs": [],
+      "moves": false,
+      "duration": 1.3
+    },
+    "lookAt": {
+      "channel": "head",
+      "needs": [
+        "target"
+      ],
+      "moves": false,
+      "duration": null
+    },
+    "expression": {
+      "channel": "face",
+      "needs": [
+        "expression"
+      ],
+      "moves": false,
+      "duration": null
+    }
+  },
+  "expressions": [
+    "neutral",
+    "happy",
+    "laugh",
+    "sad",
+    "worried",
+    "surprised",
+    "angry",
+    "confused",
+    "tired",
+    "skeptical",
+    "embarrassed"
+  ],
+  "props": {
+    "smartphone": {
+      "category": "object",
+      "hands": 1,
+      "screen": true,
+      "vehicle": false
+    },
+    "laptop": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "table": {
+      "category": "furniture",
+      "hands": 0,
+      "screen": false,
+      "vehicle": false
+    },
+    "chair": {
+      "category": "furniture",
+      "hands": 0,
+      "screen": false,
+      "vehicle": false
+    },
+    "printer": {
+      "category": "furniture",
+      "hands": 0,
+      "screen": false,
+      "vehicle": false
+    },
+    "paper": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "shoppingBag": {
+      "category": "object",
+      "hands": 1,
+      "screen": false,
+      "vehicle": false
+    },
+    "drillMachine": {
+      "category": "object",
+      "hands": 1,
+      "screen": false,
+      "vehicle": false
+    },
+    "toolbox": {
+      "category": "object",
+      "hands": 1,
+      "screen": false,
+      "vehicle": false
+    },
+    "notebook": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "pottedPlant": {
+      "category": "object",
+      "hands": 0,
+      "screen": false,
+      "vehicle": false
+    },
+    "books": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "parcel": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "groceries": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "refrigerator": {
+      "category": "furniture",
+      "hands": 0,
+      "screen": false,
+      "vehicle": false
+    },
+    "teaGlass": {
+      "category": "object",
+      "hands": 1,
+      "screen": false,
+      "vehicle": false
+    },
+    "monitor": {
+      "category": "object",
+      "hands": 0,
+      "screen": false,
+      "vehicle": false
+    },
+    "keyboard": {
+      "category": "object",
+      "hands": 0,
+      "screen": false,
+      "vehicle": false
+    },
+    "wallet": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "envelope": {
+      "category": "object",
+      "hands": 2,
+      "screen": false,
+      "vehicle": false
+    },
+    "motorcycle": {
+      "category": "vehicle",
+      "hands": 0,
+      "screen": false,
+      "vehicle": true
+    },
+    "conceptCar": {
+      "category": "vehicle",
+      "hands": 0,
+      "screen": false,
+      "vehicle": true
+    },
+    "car": {
+      "category": "vehicle",
+      "hands": 0,
+      "screen": false,
+      "vehicle": true
+    },
+    "autoRickshaw": {
+      "category": "vehicle",
+      "hands": 0,
+      "screen": false,
+      "vehicle": true
+    },
+    "bus": {
+      "category": "vehicle",
+      "hands": 0,
+      "screen": false,
+      "vehicle": true
+    }
+  },
+  "propActions": [
+    "show",
+    "remove",
+    "move",
+    "rotate",
+    "place",
+    "attach",
+    "detach",
+    "screen",
+    "scale"
+  ],
+  "sceneActions": [
+    "effect",
+    "lighting",
+    "openDoor"
+  ],
+  "cameraModes": {
+    "establishing": "high wide view of the place, slow push",
+    "wide": "full body with surroundings",
+    "mediumShot": "waist up",
+    "closeUp": "face and shoulders",
+    "extremeCloseUp": "eyes and mouth, or a small object",
+    "tracking": "follows a moving target",
+    "dollyIn": "moves towards the target",
+    "dollyOut": "moves away from the target",
+    "orbit": "circles the target (speed = degrees over the shot)",
+    "overShoulder": "past the shoulder of \"from\" onto the target",
+    "overhead": "looks straight down",
+    "lowAngle": "from below, looking up",
+    "highAngle": "from above, looking down",
+    "reactionShot": "quick push on a face",
+    "rackFocus": "focus travels from \"focusFrom\" to the target"
+  },
+  "lightingPresets": [
+    "morning",
+    "midday",
+    "goldenHour",
+    "sunset",
+    "cloudy",
+    "rainy",
+    "night",
+    "indoorWarm",
+    "indoorFluorescent",
+    "cinematicDramatic"
+  ],
+  "weather": [
+    "clear",
+    "cloudy",
+    "rain",
+    "fog",
+    "wind"
+  ],
+  "timeOfDay": [
+    "dawn",
+    "morning",
+    "noon",
+    "afternoon",
+    "golden",
+    "evening",
+    "night"
+  ],
+  "soundEffects": [
+    "footsteps",
+    "traffic",
+    "motorcycle",
+    "car",
+    "door",
+    "notification",
+    "typing",
+    "printer",
+    "paper",
+    "rain",
+    "wind",
+    "crowd",
+    "villageAmbience",
+    "officeAmbience",
+    "shopAmbience",
+    "comedy",
+    "whoosh",
+    "swing",
+    "pop",
+    "tap",
+    "ding",
+    "sparkle",
+    "boing",
+    "zap",
+    "blip",
+    "tick",
+    "flip",
+    "rattle",
+    "thud",
+    "riser",
+    "whistle",
+    "gulp",
+    "ring",
+    "clank",
+    "shutter",
+    "bird",
+    "horn",
+    "rimshot",
+    "sadTrombone",
+    "stepBoots",
+    "stepTile",
+    "stepWood",
+    "stepWater",
+    "stepGrass"
+  ],
+  "effects": [
+    "steam",
+    "smoke",
+    "dust",
+    "sparkle",
+    "confetti"
+  ],
+  "transitions": [
+    "cut",
+    "fade",
+    "dipWhite",
+    "crossfade",
+    "wipe",
+    "iris"
+  ],
+  "hudTypes": {
+    "title": "large centred headline (text, sub)",
+    "lowerThird": "name strip near the bottom (text, sub)",
+    "tag": "small rounded label (text)",
+    "card": "white card with a label and a big value (text, value)",
+    "speech": "speech bubble above a character (text, actor)",
+    "counter": "number that counts up (text, from, to, prefix, suffix)"
+  },
+  "allowedKeys": {
+    "story": [
+      "schemaVersion",
+      "title",
+      "duration",
+      "fps",
+      "characters",
+      "environments",
+      "props",
+      "scenes",
+      "audio"
+    ],
+    "character": [
+      "id",
+      "preset",
+      "appearance",
+      "name"
+    ],
+    "environment": [
+      "id",
+      "preset",
+      "timeOfDay",
+      "lighting",
+      "weather",
+      "options"
+    ],
+    "envOptions": [
+      "signs",
+      "pedestrians",
+      "traffic",
+      "floorReflection"
+    ],
+    "prop": [
+      "id",
+      "type",
+      "options"
+    ],
+    "scene": [
+      "id",
+      "start",
+      "end",
+      "environment",
+      "lighting",
+      "weather",
+      "actors",
+      "props",
+      "camera",
+      "cameras",
+      "events",
+      "soundEffects",
+      "captions",
+      "hud",
+      "transition"
+    ],
+    "actor": [
+      "character",
+      "mark",
+      "position",
+      "rotation",
+      "animation",
+      "expression",
+      "lookAt"
+    ],
+    "sceneProp": [
+      "prop",
+      "mark",
+      "position",
+      "rotation",
+      "scale",
+      "holder",
+      "hidden",
+      "screen"
+    ],
+    "camera": [
+      "type",
+      "target",
+      "from",
+      "focusFrom",
+      "position",
+      "lookAt",
+      "focalLength",
+      "speed",
+      "duration",
+      "focusDistance",
+      "dof",
+      "angle",
+      "distance",
+      "height",
+      "side",
+      "transition",
+      "time"
+    ],
+    "event": [
+      "time",
+      "actor",
+      "prop",
+      "action",
+      "target",
+      "to",
+      "position",
+      "rotation",
+      "duration",
+      "speed",
+      "expression",
+      "vehicle",
+      "hand",
+      "effect",
+      "preset",
+      "screen",
+      "face",
+      "scale"
+    ],
+    "sound": [
+      "type",
+      "time",
+      "volume",
+      "duration",
+      "pitch"
+    ],
+    "caption": [
+      "text",
+      "start",
+      "end",
+      "position",
+      "size",
+      "color"
+    ],
+    "hud": [
+      "type",
+      "text",
+      "sub",
+      "value",
+      "actor",
+      "start",
+      "end",
+      "from",
+      "to",
+      "prefix",
+      "suffix",
+      "position",
+      "color"
+    ],
+    "transition": [
+      "type",
+      "duration"
+    ],
+    "audio": [
+      "ambience",
+      "sfxVolume",
+      "voiceVolume",
+      "footsteps"
+    ]
+  }
+}
