@@ -78,7 +78,10 @@ http.createServer(async(req,res)=>{
     busy=true;
     try{return json(202,await startRender(req))}catch(e){busy=false;return json(400,{error:e.message})}
   }
-  const files=new Map([['/',['studio/index.html','text/html; charset=utf-8']],['/app.js',['studio/app.js','text/javascript']],['/sample.js',[sample,'text/plain']],['/poster.jpg',['studio/poster.jpg','image/jpeg']]]);
+  if(req.url==='/VIDEO_PROMPT.md')res.setHeader('Content-Disposition','attachment; filename="VIDEO_PROMPT.md"');
+  const files=new Map([
+    ['/VIDEO_PROMPT.md',['VIDEO_PROMPT.md','text/markdown; charset=utf-8']],
+    ['/',['studio/index.html','text/html; charset=utf-8']],['/app.js',['studio/app.js','text/javascript']],['/sample.js',[sample,'text/plain']],['/poster.jpg',['studio/poster.jpg','image/jpeg']]]);
   if(req.url==='/catalog')return json(200,catalog);
   let item=files.get(req.url);
   const [,id,ext]=req.url.match(/^\/job\/([a-f0-9-]+)(?:\/(mp4|srt|cast))?$/)||[];
