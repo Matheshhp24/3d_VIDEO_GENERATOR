@@ -206,7 +206,8 @@ async function main() {
     if(!voice)throw Error('Automatic captions need a voiceover');
     subtitles=await transcribe(voice,tool('ffmpeg'),args.language);
   }else if(args.captions) subtitles=parseSrt(fs.readFileSync(args.captions,'utf8'));
-  const art=style==='2d'?artwork(story):{};
+  const custom=process.env.FLIPBOOK_ART ? JSON.parse(fs.readFileSync(process.env.FLIPBOOK_ART,'utf8')) : {};
+  const art=style==='2d'?artwork(story,custom):{};
   const server = await serve({ subtitles,art,style,seed, story, manifest: data.manifest, extensions: data.extensions, quality, width, height, fps, voice: !!voice }, voice);
   let browser;
   try {

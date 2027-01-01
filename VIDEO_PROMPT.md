@@ -129,7 +129,26 @@ Choose exact environment presets. Some share a drawn backdrop.
 
 Declare each prop once with id and type. Then place it in every relevant scene using prop and holder or position. Suggested types include smartphone, wallet, laptop, table, books, notebook, waterBottle, guitar, snake, camera, kite, trophy, bulb, apple, dog, cat, tree, car, bus, bicycle and rocket. A laptop or table triggers desk staging. Use only one held item per actor. A water bottle example is `{"id":"water","type":"waterBottle"}` with scene placement `{"prop":"water","holder":"arun"}`.
 
-Many common object names resolve through the local illustration library. Unrecognized types can appear as text labels. Choose a familiar equivalent or show the consequence through acting. Never invent asset URLs or promise downloads.
+### Products, startups and how-to videos
+
+For a business idea, show the problem, demonstrate the solution, show the transaction and explain the benefit. For a tutorial, show the input, each change, and the result. Follow my script when it specifies a different order. Never invent revenue figures or customer claims.
+
+Use the same prop ID across shots. Prefer these exact type names (the ID is your own unique name).
+
+| Story beat | Supported prop types |
+| --- | --- |
+| Appliance repair | mixerGrinder, coupler, gear, wrench, battery, plug |
+| Product orders and logistics | box, parcel, inventory, truck, car, cart, deliveryVan |
+| Planning and funding | businessPlan, proposal, investment, budget, wallet, contract |
+| Marketing and sales | marketing, analytics, dashboard, target, invoice, paymentCard |
+| Technology | smartphone, laptop, website, computer, robot, chatbot |
+| Team and launch | team, handshake, office, rocket, bulb |
+
+These are visual symbols. An invoice icon cannot show detailed calculations. Use a short HUD for essential numbers. Place 1-3 products on the counter per shot. For example, declare mixerGrinder, coupler and box as three separate props and place them at [-1.5,0,0], [0,0,0] and [1.5,0,0]. Keep bulky products on the counter while people speak. Use an unoccupied hand for gestures. Do not assign a wave, clap, point or cheer to a person holding something in both hands. Use a new shot when changing from holding to demonstrating.
+
+If the exact product matters, use a short English type like solarInverter. The user can attach their own transparent solarInverter.png in Product artwork. Names match the prop type, not its ID. Avoid unnecessary made-up types. For ordinary background details, use an available visual equivalent. Never insert a URL, image data or code in story.js. The studio checks for missing artwork before rendering. Do not promise an automatic internet download.
+
+For each sentence, check what the viewer will see. Do not add a generic phone shot unless a phone is actually involved. Keep the speaker and gesture in frame and allow a clear pause for important product details.
 
 For a phone declare `{"id":"phone","type":"smartphone"}`. Use the following fields inside a scene with arun present and duration of at least 3 seconds. Keep screen lines short.
 

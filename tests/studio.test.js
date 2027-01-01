@@ -29,3 +29,15 @@ test('2D roles and props are scoped to the requested registry',async()=>{
   for(const role of Object.keys(jobs))assert.ok(r.character.has(role+'-female'));
   assert.ok(!(await loadEngineData()).registries.environment.has('beach'));
 });
+test('repair and business props resolve to existing images, with optional PNG overrides',()=>{
+  const types='mixerGrinder coupler gear wrench battery plug box parcel inventory truck car cart deliveryVan businessPlan proposal investment budget wallet contract marketing analytics dashboard target invoice paymentCard smartphone laptop website computer robot chatbot team handshake office rocket bulb'.split(' ');
+  const scene={props:[...types,'mixer grinder','mixer-grinder'].map(type=>({type}))};
+  const result=artwork(scene);
+  for(const {type} of scene.props){
+    const code=result[type];
+    assert.ok(code,type);
+    assert.ok(fs.existsSync(code.startsWith('/')?'.'+code:'node_modules/@twemoji/svg/'+code+'.svg'),type);
+  }
+  assert.equal(result.mixerGrinder,result['mixer grinder']);
+  assert.equal(artwork(scene,{mixergrinder:'custom'}).mixerGrinder,'custom');
+});

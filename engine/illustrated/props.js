@@ -5,8 +5,8 @@ export function phone(p,data,t,age,tap,skin){
   const guitar=/guitar/i.test(data.lines?.[0]);
   const fee=/fees/i.test(data.title);
   const accent=success?green:fee?'#c64741':'#395498';
-  at(270,475+4*sin(3*t),1+.022*sin(age*2),.018*sin(2*t),()=>{
-    path('M-206 545 L-213 188 Q-255 58 -184 -128 L-124 -2 L95 322 L28 540Z',skin,6);
+  at(270,435+4*sin(3*t),.935+.014*sin(age*2),.018*sin(2*t),()=>{
+    path('M-206 630 L-213 188 Q-255 58 -184 -128 L-124 -2 L95 322 L28 630Z',skin,6);
     box(-181,-327,362,672,49,'#59617b',7);
     box(-177,-329,354,664,46,ink,5);
     box(-162,-313,324,630,35,cream);
@@ -17,6 +17,8 @@ export function phone(p,data,t,age,tap,skin){
     at(0,-109,1+.09*Math.sin(8*age)*Math.exp(-2*age),.07*sin(t*4),()=>{
       if(success){
         oval(0,0,68,68,sun,5);oval(0,0,53,53,null,3,'#d48130');line(green,14,-28,0,-4,22,32,-21);
+      }else if(/coupler|spare|compatible part/i.test([data.title,...(data.lines||[])].join(' '))){
+        p.icon('box',-35,5,119);p.icon('coupler',38,12,96);
       }else if(guitar){
         at(0,0,1,.76,()=>{
           box(-9,-92,18,104,4,'#804437',3);box(-14,-98,28,31,5,'#df8343',3);
@@ -50,8 +52,13 @@ export function phone(p,data,t,age,tap,skin){
     });
     if(data.button){box(-131,199,262,64,32,accent,3);text(data.button,0,229,26,cream,235)}
     line(ink,6,-49,298,49,298);
-    for(let i=0;i<3;i++)box(161,15+i*43,50-i*4,42,19,skin,4);
-    box(-207,31,60,151,28,skin,4);
+    path('M171 10 Q219 -4 214 81 Q215 203 171 225Z',skin,4);
+    for(let i=0;i<4;i++){
+      const y=11+i*42;
+      box(151,y,62-i*3,43,21,skin,4);
+      box(157,y+10,22,22,9,'#ffca9d');
+    }
+    box(-207,31,60,151,28,skin,4);box(-195,41,34,45,13,"#ffca9d");
     const hit=Math.exp(-19*(tap-.04)**2);
     if(hit>.005){
       if(tap<0)oval(9,227,32-52*tap,32-52*tap,null,6,'#ffffffbb');

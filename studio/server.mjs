@@ -27,6 +27,19 @@ async function startRender(req){
   const quality=form.get('quality')||'standard', cast=form.get('cast')||'random',lang=form.get('lang')||'en';
   if(!['preview','standard','ultra'].includes(quality)||!/^[a-z0-9_]{1,40}$/i.test(cast)||!/^[a-z]{2}$/.test(lang))throw Error('Check quality, cast or language.');
   if(form.has('auto')&&!voice?.size&&!sub?.size)throw Error('Upload narration to transcribe it.');
+  const custom=Object.create(null);
+  for(const image of form.getAll('art')){
+    if(!image.size)continue;
+    const key=path.parse(image.name).name.toLowerCase().replace(/[^a-z0-9]/g,'');
+    if(!key||image.size>5e6||custom[key])throw Error('Use unique PNG prop names, up to 5 MB each.');
+    const data=Buffer.from(await image.arrayBuffer());
+    if(data.length<33||data.subarray(0,8).toString('hex')!=='89504e470d0a1a0a'||Math.max(data.readUInt32BE(16),data.readUInt32BE(20))>4096)throw Error('Use PNG files up to 4096 pixels per side.');
+    custom[key]='data:image/png;base64,'+data.toString('base64');
+  }
+  const art=artwork(story,custom);
+  const used=new Set(story.scenes.flatMap(scene=>(scene.props||[]).map(p=>p.prop)));
+  const missing=[...new Set((story.props||[]).filter(p=>used.has(p.id)&&!art[p.type]&&p.type!=='table').map(p=>p.type))];
+  if(missing.length&&!form.has('allowLabels'))throw Error('Missing artwork. Attach '+missing.map(x=>x+'.png').join(', ')+' or enable text labels.');
   const id=randomUUID(),dir=path.join(out,id),dest=path.join(dir,'film.mp4');
   fs.mkdirSync(dir);
   const file=path.join(dir,'story.js');
@@ -44,11 +57,11 @@ async function startRender(req){
     fs.writeFileSync(cap,await sub.text());
     args.push('--captions',cap);
   }else if(form.has('auto'))args.push('--captions','auto','--language',lang);
-  const art=artwork(story);
-  const missing=(story.props||[]).map(p=>p.type).filter(k=>!art[k]&&!['table','wallet','laptop'].includes(k));
+  const artFile=path.resolve(dir,'art.json');
+  fs.writeFileSync(artFile,JSON.stringify(custom));
   const job={id,status:'Preparing scenes',progress:2,missing};
   tasks.set(id,job);
-  const child=spawn(process.execPath,args,{windowsHide:true});
+  const child=spawn(process.execPath,args,{windowsHide:true,env:{...process.env,FLIPBOOK_ART:artFile}});
   let error='';
   child.stdout.on('data',chunk=>{
     const text=String(chunk),m=text.match(/frame (\d+)\/(\d+)/);

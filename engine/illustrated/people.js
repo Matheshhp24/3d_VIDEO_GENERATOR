@@ -1,5 +1,28 @@
 import {ink,cream,sun,palette,sin,cos,PI} from './ink.js';
 const skins=['#bd6643','#f2a368','#955038','#db8657','#f4b785'];
+// Local hand space runs from wrist (0,0) towards the fingertips (+Y).
+function hand(p,skin,x,y,angle,spread,point){
+  const {at,path,g}=p;
+  at(x,y,1,angle,()=>{
+    // Keep the palm and four fingers a single silhouette.
+    const d='M-11 -5 Q-17 2 -14 13 L-12 25 Q-10 32 -6 28 L-5 30 Q-1 36 1 30 Q6 34 8 27 Q14 30 14 20 L14 6 Q13 -4 10 -5';
+    if(spread>.12||point>.15){
+      for(let j=0;j<4;j++){
+        const x0=-10+6.7*j;
+        const length=point>.15?(j===0?31:7):[19,23,20,14][j]*spread;
+        const dx=(j-1.5)*4*spread;
+        p.line(ink,9,x0,10,x0+dx,16+length);
+        p.line(skin,5.3,x0,10,x0+dx,16+length);
+      }
+      path('M-11 -5 Q-16 1 -14 16 Q0 22 14 16 L13 0 L10 -5',skin);
+      path('M-11 -5 Q-16 1 -14 14 M14 14 Q15 1 10 -5',null,2.4);
+    }else{
+      path(d,skin,2.5);
+      path('M-6 28 L-7 20 M1 30 L0 21 M8 27 L7 20',null,1.7,'#793d3a');
+    }
+    path('M-12 0 Q-22 10 -21 18 Q-19 24 -14 18 L-9 11',skin,2.4);
+  });
+}
 export function person(p,t,v,opt={}){
   const {g,box,oval,path,line,at,fade}=p;
   const {walk=false,dir=1,lip=0,point=0,wave=0,hold='',mood='',nod=0,solo=false}=opt;
@@ -90,15 +113,19 @@ export function person(p,t,v,opt={}){
     x+=(139-x)*gesture;y+=((wave?10:85)-y)*gesture;
     if(s===1)x+=wave*19*sin(t*15);
     if(hold){x=s*(hold==='wallet'?51:/bottle/i.test(hold)?21:31);y=144+3*sin(phase)}
-    const ex=s*83,ey=151-gesture*27;
-    line(ink,32,s*49,94,ex,ey,x,y);line(skin,25,s*49,94,ex,ey,x,y);
-    line(ink,44,s*47,93,s*65,124);line(shirt,36,s*47,93,s*65,124);
-    line('#ffffff55',4,s*52,128,s*75,116);
-    if(!hold)at(x,y,1,wave?wave*sin(t*15)*.35:.13*s,()=>{
-      if(wave>.4&&s===1)for(let i=-2;i<=1;i++){line(ink,10,i*6+3,-4,i*8+4,-25+3*Math.abs(i));line(skin,6,i*6+3,-4,i*8+4,-25+3*Math.abs(i))}
-      if(point>.35&&s===1){line(ink,13,0,-6,31,-8);line(skin,8,0,-6,31,-8)}
-      oval(0,0,15,17,skin,3);oval(-s*11,-5,6,10,skin);
-    });
+    const reach=opt.reach||160;
+    x=Math.max(-reach,Math.min(reach,x));
+    const ex=s*(78+8*talk+7*gesture),ey=152-gesture*34-cheer*40-(s===1?36*(opt.think||0):0);
+    const sx=s*49,sy=94;
+    line(ink,31,sx,sy,ex,ey,x,y);line(skin,25,sx,sy,ex,ey,x,y);
+    const ax=sx+(ex-sx)*.57,ay=sy+(ey-sy)*.57;
+    line(ink,43,sx,sy,ax,ay);line(shirt,36,sx,sy,ax,ay);
+    if(!hold){
+      const raised=s===1?wave:0, pointed=s===1?point:0;
+      const pitch=Math.atan2(ex-x,y-ey);
+      const angle=raised>.1?-PI+.28*sin(14*t):pointed>.15?-PI/2:pitch;
+      hand(p,skin,x,y,angle,Math.max(raised,cheer,.73*talk),pointed);
+    }else oval(x,y,16,19,skin,2.6);
   }
   if(hold)at(0,144+3*sin(phase),1,0,()=>{
     const wallet=hold==='wallet', w=wallet?53:/bottle/i.test(hold)?19:29;
@@ -108,7 +135,12 @@ export function person(p,t,v,opt={}){
     else oval(-16,-21,6,6,'#5d7898');
     for(const s of [-1,1])at(s*w,3+s*4,1,s*.18,()=>{
       g.scale(-s,1);
-      for(let i=0;i<4;i++)box(-12,-19+i*10,[29,34,30,23][i],12,6,skin,2.2);
+      path('M-12 -10 Q-20 -30 -13 -32 Q-8 -34 -3 -15',skin,2.4);
+      for(let i=0;i<4;i++)at(-12,-16+i*9,1,.07*(i-2),()=>{
+        const len=[23,27,24,18][i]*(wallet?1.17:.9);
+        box(0,-5,len,10,5,skin,1.9);
+        line('#994e405c',1.1,len-9,-2,len-9,1);
+      });
     });
   });
   g.restore();

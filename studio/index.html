@@ -30,6 +30,11 @@ dialog{width:min(580px,92%);border:0;border-radius:24px;padding:26px;background:
 <form id="form">
 <div class="row"><label for="script">Story script</label><button type="button" class="link" id="example">Load sample</button></div>
 <input type="file" name="story" id="script" accept=".js,.json" required>
+<details><summary>Product artwork <small>Optional PNG files</small></summary>
+<label>Match each filename to its prop type, e.g. coupler.png
+<input type="file" name="art" accept=".png" multiple></label>
+<label><input type="checkbox" name="allowLabels" style="width:auto"> Allow text labels for missing props</label>
+<p class="note">Missing artwork pauses generation by default. Use transparent PNGs up to 5 MB each.</p></details>
 <label>Voiceover <small> · Optional WAV, MP3 or M4A</small><input type="file" name="voice" accept=".wav,.mp3,.m4a"></label>
 <div class="row"><label>Quality<select name="quality"><option value="preview">Preview · 540p</option><option value="standard" selected>Full HD · 1080p</option><option value="ultra">Ultra · 1080p</option></select></label>
 <label>Cast seed<input name="cast" placeholder="Random each time" pattern="[a-zA-Z0-9_]{1,40}"></label></div>
